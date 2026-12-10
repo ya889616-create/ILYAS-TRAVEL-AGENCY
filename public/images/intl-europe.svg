@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="alpsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F2442"/><stop offset="65%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#alpsky)"/>
+  <polygon points="0,520 220,230 440,520" fill="#1E3A5F"/>
+  <polygon points="220,230 150,330 220,310 280,335" fill="#FFFFFF"/>
+  <polygon points="300,520 580,170 860,520" fill="#0F2442"/>
+  <polygon points="580,170 490,295 570,275 660,305" fill="#FFFFFF"/>
+  <polygon points="720,520 980,220 1200,480 1200,520" fill="#1E3A5F"/>
+  <polygon points="980,220 915,310 980,295 1045,315" fill="#FFFFFF"/>
+  <rect y="520" width="1200" height="280" fill="#0369A1"/>
+  <rect y="520" width="1200" height="12" fill="#D4AF37" opacity="0.6"/>
+  <text x="60" y="740" fill="#FFFFFF" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="4">EUROPEAN ALPS &amp; GRAND CAPITALS</text>
+</svg>

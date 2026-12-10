@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0A192F"/>
+  <rect y="510" width="1200" height="190" fill="#1E293B"/>
+  <path d="M200 480 L200 265 Q200 230 245 230 L850 230 Q930 230 980 355 L1000 480 Z" fill="#F8FAFC"/>
+  <rect x="240" y="265" width="520" height="95" rx="10" fill="#1E3A5F"/>
+  <polygon points="785,265 890,265 945,360 785,360" fill="#1E3A5F"/>
+  <rect x="200" y="390" width="790" height="14" fill="#D4AF37"/>
+  <circle cx="350" cy="490" r="60" fill="#0F172A" stroke="#D4AF37" stroke-width="8"/>
+  <circle cx="350" cy="490" r="26" fill="#CBD5E1"/>
+  <circle cx="850" cy="490" r="60" fill="#0F172A" stroke="#D4AF37" stroke-width="8"/>
+  <circle cx="850" cy="490" r="26" fill="#CBD5E1"/>
+  <text x="70" y="105" fill="#D4AF37" font-family="Arial, sans-serif" font-size="34" font-weight="bold">VIP HIACE &amp; GRAND CABIN</text>
+  <text x="70" y="150" fill="#94A3B8" font-family="Arial, sans-serif" font-size="22">Toyota Hiace • Toyota Grand Cabin • Luxury Van</text>
+</svg>

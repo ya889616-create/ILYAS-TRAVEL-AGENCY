@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0A192F"/>
+  <rect y="500" width="1200" height="200" fill="#1E293B"/>
+  <path d="M220 460 L300 460 L370 320 L740 310 L920 390 L980 420 L980 475 L220 475 Z" fill="#F8FAFC"/>
+  <path d="M400 340 L550 335 L550 400 L365 400 Z" fill="#1E3A5F"/>
+  <path d="M575 335 L725 335 L845 395 L575 400 Z" fill="#1E3A5F"/>
+  <circle cx="370" cy="480" r="62" fill="#0F172A" stroke="#D4AF37" stroke-width="8"/>
+  <circle cx="370" cy="480" r="28" fill="#CBD5E1"/>
+  <circle cx="820" cy="480" r="62" fill="#0F172A" stroke="#D4AF37" stroke-width="8"/>
+  <circle cx="820" cy="480" r="28" fill="#CBD5E1"/>
+  <text x="70" y="110" fill="#D4AF37" font-family="Arial, sans-serif" font-size="34" font-weight="bold">EXECUTIVE SEDAN FLEET</text>
+  <text x="70" y="155" fill="#94A3B8" font-family="Arial, sans-serif" font-size="22">Toyota Corolla • Honda Civic • Toyota Yaris • Honda City</text>
+</svg>

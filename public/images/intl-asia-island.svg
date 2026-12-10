@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="isl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/><stop offset="50%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="lagoon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="470" fill="url(#isl)"/>
+  <circle cx="600" cy="360" r="95" fill="#FEF08A" opacity="0.9"/>
+  <rect y="470" width="1200" height="330" fill="url(#lagoon)"/>
+  <rect x="200" y="430" width="140" height="70" fill="#78350F"/>
+  <polygon points="180,430 270,380 360,430" fill="#D4AF37"/>
+  <rect x="480" y="430" width="140" height="70" fill="#78350F"/>
+  <polygon points="460,430 550,380 640,430" fill="#D4AF37"/>
+  <rect x="760" y="430" width="140" height="70" fill="#78350F"/>
+  <polygon points="740,430 830,380 920,430" fill="#D4AF37"/>
+  <text x="60" y="740" fill="#FFFFFF" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="4">MALDIVES &amp; JAPAN ESCAPES</text>
+</svg>

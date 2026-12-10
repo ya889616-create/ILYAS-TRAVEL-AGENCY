@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A192F"/><stop offset="55%" stop-color="#C88A3B"/><stop offset="100%" stop-color="#F6D38A"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C4A6E"/><stop offset="60%" stop-color="#0E7490"/><stop offset="100%" stop-color="#164E63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <circle cx="880" cy="310" r="85" fill="#FDE68A" opacity="0.9"/>
+  <path d="M0 430 L180 350 L360 390 L580 310 L760 370 L950 325 L1200 390 L1200 500 L0 500 Z" fill="#3B2F2F"/>
+  <path d="M220 450 L390 385 L590 410 L740 455 Z" fill="#6D4C3D"/>
+  <rect y="450" width="1200" height="350" fill="url(#sea)"/>
+  <path d="M0 530 Q300 500 600 530 T1200 530" fill="none" stroke="#FDE68A" stroke-width="3" opacity="0.5"/>
+  <path d="M0 610 Q320 585 650 615 T1200 600" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.3"/>
+  <text x="60" y="740" fill="#D4AF37" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="4">GWADAR &amp; MAKRAN COAST</text>
+</svg>

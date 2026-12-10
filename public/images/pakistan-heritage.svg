@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A192F"/><stop offset="60%" stop-color="#7C2D12"/><stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="960" cy="180" r="65" fill="#FDE68A" opacity="0.85"/>
+  <rect y="580" width="1200" height="220" fill="#1C1917"/>
+  <!-- Minarets & Domes -->
+  <rect x="200" y="250" width="38" height="330" fill="#7F1D1D"/>
+  <rect x="962" y="250" width="38" height="330" fill="#7F1D1D"/>
+  <path d="M440 430 Q600 220 760 430 Z" fill="#F8FAFC"/>
+  <path d="M310 460 Q385 330 460 460 Z" fill="#F1F5F9"/>
+  <path d="M740 460 Q815 330 890 460 Z" fill="#F1F5F9"/>
+  <rect x="280" y="450" width="640" height="140" fill="#991B1B"/>
+  <path d="M540 590 L540 480 Q600 420 660 480 L660 590 Z" fill="#0A192F"/>
+  <text x="60" y="740" fill="#D4AF37" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="4">PAKISTAN ROYAL HERITAGE</text>
+</svg>

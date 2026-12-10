@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="mesky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071121"/><stop offset="60%" stop-color="#1E293B"/><stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#mesky)"/>
+  <rect x="140" y="340" width="80" height="240" fill="#0F172A"/>
+  <rect x="250" y="280" width="95" height="300" fill="#1E293B"/>
+  <polygon points="585,80 615,80 645,580 555,580" fill="#E2E8F0"/>
+  <line x1="600" y1="30" x2="600" y2="85" stroke="#D4AF37" stroke-width="5"/>
+  <rect x="740" y="310" width="90" height="270" fill="#0F172A"/>
+  <rect x="860" y="360" width="110" height="220" fill="#1E293B"/>
+  <rect y="580" width="1200" height="220" fill="#091526"/>
+  <line x1="0" y1="582" x2="1200" y2="582" stroke="#D4AF37" stroke-width="4"/>
+  <text x="60" y="740" fill="#D4AF37" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="4">DUBAI, DOHA &amp; ARABIAN PENINSULA</text>
+</svg>
