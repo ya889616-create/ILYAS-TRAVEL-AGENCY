@@ -1,9 +1,9 @@
 export default function Home() {
   return (
-    <main style={{textAlign: 'center', padding: '50px'}}>
-      <h1>ILYAS TRAVEL AGENCY</h1>
+    <main style={{textAlign: 'center', padding: '50px', fontFamily: 'Arial'}}>
+      <h1 style={{fontSize: '40px', color: '#0369a1'}}>ILYAS TRAVEL AGENCY</h1>
       <h2>Explore the World, Travel Without Limits.</h2>
-      <p>Website Live ✅</p>
+      <p>✅ Website is Working Now</p>
     </main>
   )
 }
